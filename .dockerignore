@@ -1,62 +1,163 @@
-# Include any files or directories that you don't want to be copied to your
-# container here (e.g., local build artifacts, temporary files, etc.).
-#
-# For more help, visit the .dockerignore file reference guide at
+# ==========================================
+# Docker Build Context
+# ==========================================
+# Exclude unnecessary files from Docker builds.
+# Reference:
 # https://docs.docker.com/go/build-context-dockerignore/
 
-**/.DS_Store
-**/.classpath
-**/.dockerignore
-**/.env
-**/.factorypath
+
+# ==========================================
+# Git
+# ==========================================
 **/.git
 **/.gitignore
-**/.idea
-**/.project
-**/.sts4-cache
-**/.settings
-**/.toolstarget
-**/.vs
-**/.vscode
-**/.next
-**/.cache
-**/*.dbmdl
-**/*.jfm
-**/charts
-**/docker-compose*
-**/compose.y*ml
-**/Dockerfile*
+**/.dockerignore
+**/.gitattributes
+
+
+# ==========================================
+# Environment Variables / Secrets
+# ==========================================
+**/.env
+**/.env.*
 **/secrets.dev.yaml
 **/values.dev.yaml
-**/vendor
-LICENSE
-README.md
-**/*.class
+
+
+# ==========================================
+# IntelliJ IDEA
+# ==========================================
+**/.idea
 **/*.iml
 **/*.ipr
 **/*.iws
-**/*.log
+
+
+# ==========================================
+# Eclipse / Spring Tool Suite
+# ==========================================
+**/.classpath
+**/.factorypath
+**/.project
+**/.settings
+**/.sts4-cache
 **/.apt_generated
-**/.gradle
-**/.gradletasknamecache
-**/.nb-gradle
 **/.springBeans
-**/build
-**/dist
-**/gradle-app.setting
+
+
+# ==========================================
+# VS Code / Visual Studio
+# ==========================================
+**/.vscode
+**/.vs
+
+
+# ==========================================
+# NetBeans
+# ==========================================
+**/.nb-gradle
 **/nbbuild
 **/nbdist
 **/nbproject/private
+
+
+# ==========================================
+# Maven
+# ==========================================
 **/target
-*.ctxt
-.mtj.tmp
 .mvn/timing.properties
-buildNumber.properties
+
 dependency-reduced-pom.xml
-hs_err_pid*
+buildNumber.properties
 pom.xml.next
 pom.xml.releaseBackup
 pom.xml.tag
 pom.xml.versionsBackup
 release.properties
+
+
+# ==========================================
+# Gradle
+# ==========================================
+**/.gradle
+**/.gradletasknamecache
+**/build
+**/gradle-app.setting
+
+
+# ==========================================
+# Java Compiled Files
+# ==========================================
+**/*.class
+**/*.jfm
+**/*.log
+
+hs_err_pid*
 replay_pid*
+
+
+# ==========================================
+# Node.js / Frontend
+# ==========================================
+**/node_modules
+**/.next
+**/.cache
+**/dist
+**/vendor
+
+
+# ==========================================
+# Docker / Compose
+# ==========================================
+**/Dockerfile*
+**/docker-compose*
+**/compose.y*ml
+
+
+# ==========================================
+# Helm / Kubernetes
+# ==========================================
+**/charts
+
+
+# ==========================================
+# Logs
+# ==========================================
+**/*.log.*
+**/logs
+
+
+# ==========================================
+# Temporary Files
+# ==========================================
+**/*.tmp
+**/*.bak
+**/*.swp
+**/*.ctxt
+
+.mtj.tmp
+
+
+# ==========================================
+# Windows / macOS
+# ==========================================
+**/.DS_Store
+**/Thumbs.db
+**/Desktop.ini
+
+
+# ==========================================
+# Miscellaneous
+# ==========================================
+**/*.dbmdl
+**/.toolstarget
+**/screenshots
+**/*.zip
+
+
+# ==========================================
+# Documentation
+# ==========================================
+LICENSE
+README.md
+README.Docker.md
